@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Getting Started - Steps Programming Language</title>
     <meta name="description" content="Install Steps and start teaching programming in minutes. Complete setup guide for educators.">
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#0a1030">
+    <link rel="stylesheet" href="css/styles.css?v=2">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
     <nav class="navbar">
@@ -14,7 +16,8 @@
                 <span class="logo-icon">🏗️</span>
                 <span class="logo-text">Steps</span>
             </div>
-            <ul class="nav-links">
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+            <ul class="nav-links" id="site-nav">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="features.html">Features</a></li>
                 <li><a href="getting-started.html" class="active">Getting Started</a></li>
@@ -86,10 +89,10 @@ venv\Scripts\activate            # On Windows</code></pre>
                 <div class="step-card">
                     <div class="step-number">4</div>
                     <div class="step-content">
-                        <h3>Install IDE Dependencies (Optional)</h3>
-                        <p>For the best experience, install the Steps IDE:</p>
-                        <pre class="code-block"><code>pip install textual watchfiles</code></pre>
-                        <p class="step-note">The IDE provides a graphical development environment built specifically for Steps.</p>
+                        <h3>Install the Steps IDE (Optional)</h3>
+                        <p>For the best experience, add the desktop IDE:</p>
+                        <pre class="code-block"><code>pip install -e ".[ide]"</code></pre>
+                        <p class="step-note">This adds PyQt6 and the <code>steps-ide</code> command, a graphical development environment built specifically for Steps.</p>
                     </div>
                 </div>
 
@@ -325,7 +328,7 @@ Variables:
                 <div class="trouble-item">
                     <h3>IDE won't start</h3>
                     <p><strong>Problem:</strong> Error launching Steps IDE</p>
-                    <p><strong>Solution:</strong> Make sure you've installed IDE dependencies: <code>pip install textual watchfiles</code></p>
+                    <p><strong>Solution:</strong> Make sure you've installed the IDE extra: <code>pip install -e ".[ide]"</code></p>
                 </div>
             </div>
 
@@ -411,5 +414,6 @@ Variables:
             </div>
         </div>
     </footer>
+    <script src="js/site.js?v=2" defer></script>
 </body>
 </html>

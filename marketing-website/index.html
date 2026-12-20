@@ -7,7 +7,9 @@
     <title>Steps Programming Language - Learn Programming Through Architecture</title>
     <meta name="description"
         content="Steps is an educational programming language that makes program structure visible and mandatory, teaching students through an architectural metaphor.">
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="theme-color" content="#0a1030">
+    <link rel="stylesheet" href="css/styles.css?v=2">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
@@ -17,7 +19,8 @@
                 <span class="logo-icon">🏗️</span>
                 <span class="logo-text">Steps</span>
             </div>
-            <ul class="nav-links">
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+            <ul class="nav-links" id="site-nav">
                 <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="features.html">Features</a></li>
                 <li><a href="getting-started.html">Getting Started</a></li>
@@ -397,6 +400,7 @@ python -m steps_repl.main</code></pre>
             </div>
         </div>
     </footer>
+    <script src="js/site.js?v=2" defer></script>
 </body>
 
 </html>

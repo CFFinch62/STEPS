@@ -17,7 +17,8 @@ marketing-website/
 ├── css/
 │   └── styles.css          # Complete stylesheet with responsive design
 ├── images/                 # (placeholder for images/screenshots)
-├── js/                     # (placeholder for future interactivity)
+├── js/
+│   └── site.js             # Mobile menu button
 └── README.md              # This file
 ```
 
@@ -82,10 +83,12 @@ marketing-website/
 
 ### Visual Design
 - **Color Scheme:**
-  - Primary: Blue (#2563eb) - Trust, education
-  - Secondary: Green (#10b981) - Success, growth
+  - Brand: Blue (#2f5bea) - Trust, education
+  - Success: Green (#059669) - Success, growth
   - Accent: Amber (#f59e0b) - Attention, highlights
-  - Gradient: Purple gradient for hero sections
+  - Hero, page headers and call-to-action: dark navy with a blueprint grid
+  - Light and dark themes, chosen from the visitor's system setting
+  - All colours are set in the `theme` and `Design tokens` blocks at the top of `css/styles.css`
 
 - **Typography:**
   - Headings: System font stack (clean, professional)
@@ -99,9 +102,10 @@ marketing-website/
   - Scrollable for long examples
 
 ### Responsive Design
-- Mobile-first approach
-- Breakpoints at 768px and 480px
-- Flexible grid layouts
+- Fluid type, spacing and page width (`clamp()`), from 320px phones to ultrawide monitors
+- Navigation collapses to a menu button below 860px
+- Two-column sections stack below 900px; card grids step 1 → 2 → 3 or 4 columns
+- Long code lines scroll inside their block instead of widening the page
 - Readable font sizes across devices
 
 ### User Experience
@@ -149,7 +153,7 @@ marketing-website/
 - Modern browsers (Chrome, Firefox, Safari, Edge)
 - CSS Grid and Flexbox for layouts
 - CSS Variables for theming
-- No JavaScript required (pure HTML/CSS)
+- JavaScript only for the mobile menu button (`js/site.js`); without it the links wrap under the logo
 
 ### Performance
 - Minimal external dependencies
