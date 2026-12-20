@@ -169,7 +169,6 @@ marketing-website/
 ### Potential Additions
 - [ ] Screenshot gallery of IDE and examples
 - [ ] Video walkthrough/demo
-- [ ] Interactive code playground (REPL in browser)
 - [ ] Downloadable lesson plans for educators
 - [ ] Community forum integration
 - [ ] Blog for teaching tips and updates

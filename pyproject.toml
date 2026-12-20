@@ -36,7 +36,6 @@ classifiers = [
 # heavyweight downloads. Everything else is an extra:
 #   .[ide]     the PyQt6 desktop IDE (steps-ide)   <- setup.sh installs this
 #   .[serial]  pyserial, for the instruments projects
-#   .[web]     the steps-web backend (not shipped in the wheel)
 #   .[vm]      the parked NucleusVM engine
 #   .[dev]     test and lint tooling
 dependencies = []
@@ -56,13 +55,6 @@ ide = [
 ]
 serial = [
     "pyserial>=3.5",
-]
-# steps-web/ only. Not part of the installed package (see `packages` below,
-# which ships src/steps and src/steps_ide), so nothing you pip-install imports
-# these -- they are here for working on the web backend from a checkout.
-web = [
-    "fastapi>=0.135.1",
-    "uvicorn>=0.41.0",
 ]
 # The experimental `--engine vm` path only. NucleusVM is not on PyPI and is
 # not required to run STEPS: the tree-walking interpreter is the default and
