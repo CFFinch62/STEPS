@@ -199,7 +199,6 @@ A living checklist of proposed improvements to the Steps programming language, I
 - [ ] **Standalone installer (Windows)**: MSI or .exe installer with Python bundled
 - [ ] **Standalone installer (macOS)**: .dmg with bundled Python runtime
 - [ ] **Docker image**: For classroom lab environments
-- [ ] **Web playground**: A browser-based Steps interpreter (could use Pyodide) for try-before-install
 
 ---
 

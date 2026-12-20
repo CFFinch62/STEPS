@@ -221,7 +221,7 @@ A rewrite becomes worthwhile when:
 
 3. **Memory safety without GC** — Important when you eventually want to add concurrency (async steps, parallel loops).
 
-4. **The Rust → WASM pipeline** — You could compile STEPS to WebAssembly and run it in browsers. Imagine a STEPS playground website where students run code without installing anything.
+4. **The Rust → WASM pipeline** — You could compile STEPS to WebAssembly and run it in browsers. Students could run code without installing anything.
 
 5. **You already have PLAIN and FORGE in the pipeline** — Building STEPS in Rust gives you foundational infrastructure (lexer framework, AST patterns, error reporting) you can reuse for your other two languages.
 
@@ -298,9 +298,8 @@ I'd recommend having STEPS programs generate HTML/CSS/JS and serve them via a lo
 
 1. **Students learn transferable skills** — The output is real HTML/CSS they can inspect in browser dev tools
 2. **Cross-platform by default** — Every OS has a browser
-3. **You already have FastAPI + uvicorn** in your dependencies
-4. **Event handling via WebSockets** — Button clicks send messages back to the STEPS runtime over a WebSocket
-5. **Zero native widget complexity** — No OS-specific rendering bugs
+3. **Event handling via WebSockets** — Button clicks send messages back to the STEPS runtime over a WebSocket
+4. **Zero native widget complexity** — No OS-specific rendering bugs
 
 The architecture would be:
 

@@ -96,3 +96,14 @@ including launching `steps-ide`.
 - Bare `pip install -e .` in a clean venv: **zero** third-party packages,
   `steps run` works, `steps-ide` prints the install hint and exits 1.
 - Existing dev venv unaffected; 450 tests pass.
+
+---
+
+## Follow-up: `steps-web` and the `web` extra removed (2026-12-20)
+
+The hosted web app was shut down, so `steps-web/` and its `render.yaml` deploy
+config were deleted and the `web` extra (`fastapi`, `uvicorn`) was dropped from
+`pyproject.toml`. The remaining extras are `ide`, `serial`, `vm` and `dev`.
+
+`uv.lock` was deleted at the same time. It predated the extras split above and
+could not be regenerated, because `nucleus-vm` is not on PyPI.
